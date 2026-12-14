@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REDLINE Smart Gauge - PCX 160 Web Flasher</title>
+  <script type="module" src="https://unpkg.com"></script>
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #0f0f0f;
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+    .box {
+      background: #1a1a1a;
+      border: 1px solid #333;
+      padding: 2rem;
+      border-radius: 12px;
+      max-width: 420px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.6);
+    }
+    h1 { color: #ff3b30; font-size: 1.5rem; margin-bottom: 0.5rem; }
+    p { color: #cccccc; font-size: 0.95rem; line-height: 1.5; margin-bottom: 1.5rem; }
+    .note { font-size: 0.8rem; color: #888; margin-top: 1.2rem; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>REDLINE Gauge (PCX 160)</h1>
+    <p>เฟิร์มแวร์ปรับแต่งสำหรับ Honda PCX 160 (CVT)<br>รองรับบอร์ด CYD 2.8" รุ่น 2 พอร์ต (ST7789)</p>
+    
+    <esp-web-install-button manifest="manifest.json"></esp-web-install-button>
+    
+    <div class="note">กรุณาเปิดผ่านเบราว์เซอร์ Google Chrome หรือ Microsoft Edge บนคอมพิวเตอร์</div>
+  </div>
+</body>
+</html>
